@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/yashraj-32/leetcode-dsa-solutions/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/yashraj-32/leetcode-dsa-solutions/tree/master/0079-word-search) |
 | [0171-excel-sheet-column-number](https://github.com/yashraj-32/leetcode-dsa-solutions/tree/master/0171-excel-sheet-column-number) |
+| [0709-to-lower-case](https://github.com/yashraj-32/leetcode-dsa-solutions/tree/master/0709-to-lower-case) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yashraj-32/leetcode-dsa-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/yashraj-32/leetcode-dsa-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Stack
